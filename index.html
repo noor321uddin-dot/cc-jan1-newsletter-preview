@@ -1,13 +1,111 @@
-<!doctype html><html><head><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width, initial-scale=0.5"><meta charset="utf-8"><title>Crazy Creek Jan 1 newsletters</title><style>
-*{box-sizing:border-box}body{margin:0;background:#0B1220;color:#E6EEF8;font-family:'Segoe UI',Arial,sans-serif}
-.wrap{padding:28px 28px 40px}
-h1{font:700 30px/1.15 'Segoe UI',Arial,sans-serif;margin:0 0 4px}
-.sub{color:#9FB3C8;font-size:16px;margin:0 0 22px}
-.k{display:inline-block;font:700 12px/1 Consolas,monospace;letter-spacing:.14em;color:#050E1D;background:#00C4E0;padding:6px 9px;margin-bottom:12px;text-transform:uppercase}
-.row{display:flex;gap:24px;align-items:flex-start}
-.col{width:640px;flex:none}
-.cap{font:700 12px/1.4 Consolas,monospace;letter-spacing:.1em;color:#7FE3F2;text-transform:uppercase;margin:0 0 2px}
-.subj{font-size:15px;color:#E6EEF8;margin:0 0 10px}
-iframe{width:640px;border:0;background:#050E1D;display:block}
-.sec{margin-bottom:56px}
-</style></head><body><div class="wrap"><h1>Crazy Creek · Early Bird extended to January 1</h1><p class="sub">Three newsletter options, three emails each. Pick one. Sends go Dec 26, Dec 29 and Dec 31 to past guests.</p><div class="sec"><span class="k">Concept A</span><h1>The date moved</h1><p class="sub">Leads with the deadline and the discounts.</p><div class="row"><div class="col"><p class="cap">Email 1 · Dec 26</p><p class="subj">Subject: Early Bird extended to Jan 1</p><iframe src="concept-a/email-1.html" height="2120" scrolling="no"></iframe></div><div class="col"><p class="cap">Email 2 · Dec 29</p><p class="subj">Subject: The crew trip to Revelstoke, BC</p><iframe src="concept-a/email-2.html" height="2120" scrolling="no"></iframe></div><div class="col"><p class="cap">Email 3 · Dec 31</p><p class="subj">Subject: Early Bird ends tomorrow at 11:59 pm</p><iframe src="concept-a/email-3.html" height="2120" scrolling="no"></iframe></div></div></div><div class="sec"><span class="k">Concept B</span><h1>Ride all day. Soak it off.</h1><p class="sub">Tells one day at the resort, mostly in photos.</p><div class="row"><div class="col"><p class="cap">Email 1 · Dec 26</p><p class="subj">Subject: Eagle Pass, 3 min from your cabin</p><iframe src="concept-b/email-1.html" height="1960" scrolling="no"></iframe></div><div class="col"><p class="cap">Email 2 · Dec 29</p><p class="subj">Subject: Ride Revy all day. Soak it off.</p><iframe src="concept-b/email-2.html" height="1960" scrolling="no"></iframe></div><div class="col"><p class="cap">Email 3 · Dec 31</p><p class="subj">Subject: Early Bird ends tomorrow night</p><iframe src="concept-b/email-3.html" height="1960" scrolling="no"></iframe></div></div></div><div class="sec"><span class="k">Concept C</span><h1>Pick your cabin</h1><p class="sub">Leads with the cabins.</p><div class="row"><div class="col"><p class="cap">Email 1 · Dec 26</p><p class="subj">Subject: Your Revy base camp, extended to Jan 1</p><iframe src="concept-c/email-1.html" height="1900" scrolling="no"></iframe></div><div class="col"><p class="cap">Email 2 · Dec 29</p><p class="subj">Subject: Dry gear by morning</p><iframe src="concept-c/email-2.html" height="1900" scrolling="no"></iframe></div><div class="col"><p class="cap">Email 3 · Dec 31</p><p class="subj">Subject: January weekends go first</p><iframe src="concept-c/email-3.html" height="1900" scrolling="no"></iframe></div></div></div></div></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Crazy Creek · Early Bird extended to January 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@700&family=Open+Sans:wght@400;600&family=Oswald:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#050E1D; --night2:#0F172A; --line:#1E293B; --ice:#F0F8FF; --mute:#9FB2CB;
+  --cyan:#00C4E0; --amber:#F5B942;
+  --gutter:clamp(16px,3vw,40px);
+}
+*{box-sizing:border-box}
+html{background:var(--night2);color:var(--ice);scroll-behavior:smooth;scrollbar-color:#2A3A55 var(--night2)}
+body{margin:0;font:400 16px/1.6 'Open Sans',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+::selection{background:var(--cyan);color:var(--night)}
+a{color:var(--cyan);text-underline-offset:3px}
+a:focus-visible,iframe:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+
+header.top{padding:clamp(28px,5vw,56px) var(--gutter) 0}
+h1{margin:0;font:700 clamp(34px,5.2vw,64px)/1.02 Oswald,'Arial Narrow',Arial,sans-serif;letter-spacing:-.01em;text-transform:uppercase;text-wrap:balance}
+h1 span{color:var(--cyan)}
+.lede{margin:16px 0 0;max-width:62ch;color:var(--mute);font-size:17px}
+.lede b{color:var(--ice);font-weight:600}
+
+nav{position:sticky;top:0;z-index:5;display:flex;gap:8px;flex-wrap:wrap;padding:14px var(--gutter);margin-top:28px;background:rgba(15,23,42,.92);backdrop-filter:blur(8px);border-block:1px solid var(--line)}
+nav a{font:700 12px/1 'JetBrains Mono','Courier New',monospace;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--ice);padding:11px 14px;border:1px solid var(--line);border-radius:3px;transition:border-color .2s,color .2s}
+nav a:hover{border-color:var(--cyan);color:var(--cyan)}
+
+section{padding:clamp(36px,5vw,64px) var(--gutter) 0;scroll-margin-top:64px}
+h2{margin:0;font:700 clamp(26px,3.2vw,40px)/1.08 Oswald,'Arial Narrow',Arial,sans-serif;letter-spacing:-.005em;text-transform:uppercase}
+h2 i{font-style:normal;color:var(--cyan);margin-right:.45em}
+.about{margin:8px 0 28px;max-width:62ch;color:var(--mute)}
+
+.row{display:grid;grid-template-columns:repeat(3,600px);gap:28px;align-items:start;transform-origin:0 0}
+figure{margin:0;min-width:0}
+figcaption{margin:0 0 12px}
+.when{display:block;font:700 12px/1.3 'JetBrains Mono','Courier New',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan)}
+.subj{display:block;margin-top:4px;font-size:15px;line-height:1.4;color:var(--ice)}
+.subj em{font-style:normal;color:var(--mute)}
+iframe{display:block;width:100%;max-width:600px;border:0;background:var(--night);box-shadow:0 0 0 1px var(--line),0 18px 40px -18px rgba(0,0,0,.7)}
+
+footer{padding:56px var(--gutter) 64px;color:var(--mute);font-size:14px;max-width:calc(70ch + 2*var(--gutter))}
+
+@media (max-width:1100px){
+  .row{grid-template-columns:minmax(0,600px);gap:40px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Early Bird, extended <span>to January 1.</span></h1>
+  <p class="lede">Three newsletter options for past guests. <b>Pick one.</b> Each option is three emails, going out Sat Dec 26, Tue Dec 29 and Thu Dec 31. Where an email says "Hi there," the guest's first name is filled in when it sends.</p>
+</header>
+<nav aria-label="Options">
+  <a href="#a">A · The date moved</a>
+  <a href="#b">B · Ride all day</a>
+  <a href="#c">C · Pick your cabin</a>
+</nav>
+<main id="main"></main>
+<footer>Drafts for review. Not yet tested in Gmail, Outlook or Constant Contact. Photos are the resort's own.</footer>
+<script>
+const OPTIONS = [
+  {id:'a', name:'The date moved', about:'Leads with the new deadline and the discounts. The most facts of the three.', mails:[
+    ['Sat Dec 26','Early Bird extended to Jan 1'],['Tue Dec 29','The crew trip to Revelstoke, BC'],['Thu Dec 31','Early Bird ends tomorrow at 11:59 pm']]},
+  {id:'b', name:'Ride all day. Soak it off.', about:'Tells one day at the resort, morning to night, mostly in photos. The fewest words.', mails:[
+    ['Sat Dec 26','Eagle Pass, 3 min from your cabin'],['Tue Dec 29','Ride Revy all day. Soak it off.'],['Thu Dec 31','Early Bird ends tomorrow night']]},
+  {id:'c', name:'Pick your cabin', about:'Leads with the three cabins: Apex, Monashee and the new Selkirk.', mails:[
+    ['Sat Dec 26','Your Revy base camp, extended to Jan 1'],['Tue Dec 29','Dry gear by morning'],['Thu Dec 31','January weekends go first']]},
+];
+const FALLBACK = {a:[2010,2010,1780], b:[1560,1790,1300], c:[1620,1840,1620]};
+const only = new URLSearchParams(location.search).get('only');
+const main = document.getElementById('main');
+if (only) { document.querySelector('header.top').remove(); document.querySelector('nav').remove(); document.querySelector('footer').remove(); }
+for (const o of OPTIONS) {
+  if (only && only !== o.id) continue;
+  const s = document.createElement('section'); s.id = o.id;
+  s.innerHTML = `<h2><i>${o.id.toUpperCase()}</i>${o.name}</h2><p class="about">${o.about}</p><div class="row">` +
+    o.mails.map((m,i)=>`<figure><figcaption><span class="when">Email ${i+1} · ${m[0]}</span><span class="subj"><em>Subject:</em> ${m[1]}</span></figcaption><iframe title="Option ${o.id.toUpperCase()}, email ${i+1}: ${m[1]}" src="concept-${o.id}/email-${i+1}.html" height="${FALLBACK[o.id][i]}" scrolling="no" loading="eager"></iframe></figure>`).join('') + `</div>`;
+  main.appendChild(s);
+}
+function dress(f){
+  try{
+    const d = f.contentDocument; if(!d || !d.body) return;
+    const w = d.createTreeWalker(d.body, NodeFilter.SHOW_TEXT); let n;
+    while((n = w.nextNode())) if(n.nodeValue.includes('[[FIRSTNAME')) n.nodeValue = n.nodeValue.replace(/\[\[FIRSTNAME OR "there"\]\]/g,'there');
+    d.querySelectorAll('a').forEach(a=>a.setAttribute('target','_blank'));
+    const fit = ()=>{ f.style.height = d.documentElement.scrollHeight + 'px'; };
+    fit(); if(d.fonts && d.fonts.ready) d.fonts.ready.then(fit);
+    d.querySelectorAll('img').forEach(im=>{ if(!im.complete) im.addEventListener('load', fit, {once:true}); });
+    f._fit = fit;
+  }catch(e){ /* opened straight from disk: the fallback heights stay */ }
+}
+function scale(){
+  const wide = matchMedia('(min-width:1101px)').matches;
+  document.querySelectorAll('.row').forEach(r=>{
+    r.style.zoom = '';
+    if(!wide) return;
+    const need = 3*600 + 2*28, have = r.parentElement.clientWidth - 2*parseFloat(getComputedStyle(r.parentElement).paddingLeft);
+    r.style.zoom = Math.min(1, have/need).toFixed(4);
+  });
+  document.querySelectorAll('iframe').forEach(f=>f._fit && f._fit());
+}
+document.querySelectorAll('iframe').forEach(f=>{ f.addEventListener('load', ()=>{ dress(f); }); if(f.contentDocument && f.contentDocument.readyState==='complete') dress(f); });
+addEventListener('resize', scale); scale();
+</script>
+</body>
+</html>
