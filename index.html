@@ -53,25 +53,19 @@ footer{padding:56px var(--gutter) 64px;color:var(--mute);font-size:14px;max-widt
 <body>
 <header class="top">
   <h1>Early Bird, extended <span>to January 1.</span></h1>
-  <p class="lede">Three newsletter options for past guests. <b>Pick one.</b> Each option is three emails, going out Sat Dec 26, Tue Dec 29 and Thu Dec 31. Where an email says "Hi there," the guest's first name is filled in when it sends.</p>
+  <p class="lede"><b>Option A, updated.</b> Three emails to past guests, going out Sat Dec 26, Tue Dec 29 and Thu Dec 31. Where an email says "Hi there," the guest's first name is filled in when it sends.</p>
 </header>
-<nav aria-label="Options">
-  <a href="#a">A · The date moved</a>
-  <a href="#b">B · Ride all day</a>
-  <a href="#c">C · Pick your cabin</a>
-</nav>
+
 <main id="main"></main>
 <footer>Drafts for review. Not yet tested in Gmail, Outlook or Constant Contact. Photos are the resort's own.</footer>
 <script>
 const OPTIONS = [
-  {id:'a', name:'The date moved', about:'Leads with the new deadline and the discounts. The most facts of the three.', mails:[["Sat Dec 26", "You missed December 20. We moved it."], ["Tue Dec 29", "Trucks parked. Fire pit lit. Pools till 10."], ["Thu Dec 31", "After tomorrow night, this rate is gone"]]},
-  {id:'b', name:'Ride all day. Soak it off.', about:'Tells one day at the resort, morning to night, mostly in photos. The fewest words.', mails:[["Sat Dec 26", "December 20 came and went. Revelstoke didn't."], ["Tue Dec 29", "Boots off at five. In the water by half past."], ["Thu Dec 31", "After tomorrow night, this rate is gone"]]},
-  {id:'c', name:'Pick your cabin', about:'Leads with the three cabins: Apex, Monashee and the new Selkirk.', mails:[["Sat Dec 26", "The cabins are still here. So is Early Bird."], ["Tue Dec 29", "Wet gear at 6 pm. Dry by morning."], ["Thu Dec 31", "Tomorrow night, Early Bird is done"]]},
+  {id:'a', name:'The date moved', about:'Updated version. Every email now says what the offer is, how much it saves, how to get the code and when it ends.', mails:[["Sat Dec 26","Early Bird extended: up to 30% off till Jan 1"],["Tue Dec 29","Up to 30% off your Revelstoke sled trip"],["Thu Dec 31","Last day tomorrow: up to 30% off ends Jan 1"]]}
 ];
 const FALLBACK = {a:[2010,2010,1780], b:[1560,1790,1300], c:[1620,1840,1620]};
 const only = new URLSearchParams(location.search).get('only');
 const main = document.getElementById('main');
-if (only) { document.querySelector('header.top').remove(); document.querySelector('nav').remove(); document.querySelector('footer').remove(); }
+if (only) { document.querySelectorAll('header.top, nav, footer').forEach(e=>e.remove()); }
 for (const o of OPTIONS) {
   if (only && only !== o.id) continue;
   const s = document.createElement('section'); s.id = o.id;
